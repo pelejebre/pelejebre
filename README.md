@@ -42,9 +42,3 @@ I design and build practical **in-house AI tools and process automations** by co
 - Publishing sanitized **n8n / Make.com / Power Automate** workflow blueprints
 
 ---
-
-<p align="center">
-  <a href="https://github.com/pelejebre"><img src="icono_github.png" width="22" alt="GitHub"></a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/robertomartinesteban/"><img src="icono_linkedin.png" width="22" alt="LinkedIn"></a>
-</p>
