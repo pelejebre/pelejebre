@@ -67,6 +67,7 @@ Soy un **entusiasta de la tecnología, la IA aplicada y la automatización de pr
 
 ### Otros proyectos clave
 
+- 📧 **[gestor-correos](https://github.com/pelejebre/gestor-correos)** — Visor y gestor web local estilo Outlook para explorar, indexar en **SQLite**, buscar, analizar y exportar correos `.msg` (100 % Python estándar, sin dependencias externas).
 - 📈 **[flow-forecast](https://github.com/pelejebre/flow-forecast)** — Predicción horaria multihorizonte de caudales mediante aprendizaje profundo (LSTM, TCN, Transformer) en PyTorch, con exportación ONNX y seguimiento en TensorBoard.
 - 🤖 **[agentic-job-application-workflow](https://github.com/pelejebre/agentic-job-application-workflow)** — Flujo agéntico local para automatizar análisis de compatibilidad ATS, adaptación de CV y generación de cartas de presentación en PDF (HTML/CSS + Chromium Headless).
 - 🎙️ **[Conversor_Audio_a_Texto](https://github.com/pelejebre/Conversor_Audio_a_Texto)** — Transcriptor de audio a texto 100 % local acelerado por GPU CUDA (`faster-whisper` en float16 + diarización opcional con `PyAnnote`).
@@ -80,7 +81,7 @@ Soy un **entusiasta de la tecnología, la IA aplicada y la automatización de pr
 | **📊 Ciencia de datos y ML** | ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white) |
 | **🤖 Ingeniería agéntica** | ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white) ![OpenCode](https://img.shields.io/badge/OpenCode-18181B?style=flat-square&logo=opencode&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-10A37F?style=flat-square) ![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=flat-square&logo=googlegemini&logoColor=white) |
 | **⚙️ Automatización de procesos** | ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![Make](https://img.shields.io/badge/Make.com-6D00CC?style=flat-square&logo=make&logoColor=white) ![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=flat-square) |
-| **🧰 Escritorio y utilidades** | ![Qt](https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
+| **🧰 Escritorio y utilidades** | ![PySide6](https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
 
 ## 🔭 Explorando actualmente
 
